@@ -1,6 +1,6 @@
 //U1
 const axios = require("axios");
-
+console.log("File pingged");
 const webhookURL = process.env.DISCORD_WEBHOOK_URL;
 const messageID = "1568947127172862044";
 
