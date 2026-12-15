@@ -1,6 +1,5 @@
 //U1
 const axios = require("axios");
-console.log("File pingged");
 const webhookURL = process.env.DISCORD_WEBHOOK_URL;
 const messageID = "1568947127172862044";
 
@@ -46,7 +45,6 @@ async function getPeerPings(excludeNode) {
 
 
 async function updateServerStatus(data) {
-  return true;
   const {
     online = false,
     playerCount = 0,
