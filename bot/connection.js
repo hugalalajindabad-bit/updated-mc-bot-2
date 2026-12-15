@@ -15,8 +15,8 @@ function createBotManager() {
     if (stopping || bot) return;
     const currentGeneration = ++generation;
     const options = {
-      host: process.env.MC_HOST || 'mazdoor-union-0-8f1edd.play.shulkerboxes.com',
-      port: Number(process.env.MC_PORT) || 25565,
+      host: process.env.MC_HOST || 'SUJOY99.aternos.me',
+      port: Number(process.env.MC_PORT) || 34066,
       username: process.env.MC_USERNAME || 'bowt_0',
       auth: process.env.MC_AUTH || 'offline'
     };
