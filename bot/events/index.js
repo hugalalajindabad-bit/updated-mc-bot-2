@@ -4,7 +4,7 @@ function registerBotEvents(bot, callbacks = {}) {
   bot.on('spawn', () => { authSent = false; callbacks.onSpawn?.(); });
   bot.on('message', message => {
     const text = message?.toString?.() || '';
-    if (/waiting for your password|enter your password|password required|please login|please log in|login required/i.test(text) && !authSent) {
+    if (/Please use \/login <password> to authenticate.|waiting for your password|enter your password|password required|please login|please log in|login required/i.test(text) && !authSent) {
       authSent = true;
       autoAuthenticate(bot);
     }
